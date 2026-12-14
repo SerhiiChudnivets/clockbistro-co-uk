@@ -52,6 +52,7 @@
   "faq_schema": null,
   "seo_description": "Compare non GamStop casinos for UK players in 2026. Explore casino reviews, bonuses, payment methods, withdrawal limits, licensing and gambling risks.",
   "redirect_site": null,
+  "class_salt": null,
   "hero_title": "Non GamStop Casinos UK – Independent Casino Guide 2026",
   "hero_subtitle": null,
   "hero_badge": null,
@@ -172,8 +173,8 @@
   ],
   "FAQ": null,
   "url": "www.clockbistro.co.uk",
-  "_generated_at": "2026-12-14T10:08:40.330Z",
+  "_generated_at": "2026-12-14T15:29:17.544Z",
   "_version": "1.0.0",
-  "_last_deploy": "2026-12-14T10:08:41.033Z",
-  "_deploy_trigger": "txb2k3"
+  "_last_deploy": "2026-12-14T15:29:18.778Z",
+  "_deploy_trigger": "z5hra"
 }
