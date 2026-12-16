@@ -4,7 +4,7 @@
   "html_head": "<meta name=\"google-site-verification\" content=\"YbRCoY5ONTgZV4GrnlLFqFq0glJVBKB13n44VHtcfKQ\" />\n<link rel=\"canonical\" href=\"https://www.clockbistro.co.uk/images/menus/menu-2t.jpg\">\n<link rel=\"alternate\" href=\"https://www.clockbistro.co.uk/images/menus/menu-2t.jpg\" hreflang=\"en-GB\">\n<link rel=\"alternate\" href=\"https://www.clockbistro.co.uk/images/menus/menu-2t.jpg\" hreflang=\"en\">\n<link rel=\"alternate\" href=\"https://www.clockbistro.co.uk/images/menus/menu-2t.jpg\" hreflang=\"x-default\">",
   "template": "review",
   "language_code": "en",
-  "allow_indexing": true,
+  "allow_indexing": false,
   "redirect_404s_to_homepage": true,
   "use_www_version": true,
   "breadcrumbs": false,
@@ -173,8 +173,8 @@
   ],
   "FAQ": null,
   "url": "www.clockbistro.co.uk",
-  "_generated_at": "2026-12-16T11:08:30.124Z",
+  "_generated_at": "2026-12-16T11:11:18.849Z",
   "_version": "1.0.0",
-  "_last_deploy": "2026-12-16T11:08:31.086Z",
-  "_deploy_trigger": "hyh3ae"
+  "_last_deploy": "2026-12-16T11:11:19.761Z",
+  "_deploy_trigger": "976191"
 }
